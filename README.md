@@ -2,8 +2,6 @@
 
 **ガウスモデルにおける最大分散比制約下の最適再ランダム化**
 
-**Author / 著者**　[satoof2](https://github.com/satoof2)
-
 [English paper](paper/en/main.pdf) · [日本語論文](paper/ja/main.pdf) · [Reproduction / 再現手順](paper/README.md) · [Lean proofs / 形式証明](lean/README.md)
 
 ## Which assignments should we accept?
