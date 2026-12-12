@@ -919,3 +919,78 @@ open Rerandomization
 #print axioms Rerandomization.FiniteCounterexample.effect
 #check Rerandomization.FiniteCounterexample.bias
 #print axioms Rerandomization.FiniteCounterexample.bias
+
+#check Rerandomization.Gaussian.Joint.eventAt
+#print axioms Rerandomization.Gaussian.Joint.eventAt
+#check Rerandomization.Gaussian.Joint.LAt
+#print axioms Rerandomization.Gaussian.Joint.LAt
+#check Rerandomization.Gaussian.Joint.VAt
+#print axioms Rerandomization.Gaussian.Joint.VAt
+#check Rerandomization.Gaussian.Joint.measurable_eventAt
+#print axioms Rerandomization.Gaussian.Joint.measurable_eventAt
+#check Rerandomization.Gaussian.Joint.mass_eventAt
+#print axioms Rerandomization.Gaussian.Joint.mass_eventAt
+#check Rerandomization.Gaussian.Joint.LAt_eq
+#print axioms Rerandomization.Gaussian.Joint.LAt_eq
+#check Rerandomization.Gaussian.Joint.VAt_eq
+#print axioms Rerandomization.Gaussian.Joint.VAt_eq
+#check Rerandomization.Gaussian.Joint.ratio_pos_of_mem
+#print axioms Rerandomization.Gaussian.Joint.ratio_pos_of_mem
+#check Rerandomization.Gaussian.Joint.eventAt_right
+#print axioms Rerandomization.Gaussian.Joint.eventAt_right
+#check Rerandomization.Gaussian.Joint.eventAt_left
+#print axioms Rerandomization.Gaussian.Joint.eventAt_left
+#check Rerandomization.Gaussian.Joint.representative_values
+#print axioms Rerandomization.Gaussian.Joint.representative_values
+#check Rerandomization.Gaussian.Joint.VAt_right
+#print axioms Rerandomization.Gaussian.Joint.VAt_right
+#check Rerandomization.Gaussian.Joint.VAt_left
+#print axioms Rerandomization.Gaussian.Joint.VAt_left
+#check Rerandomization.Gaussian.Joint.mp_le_VAt
+#print axioms Rerandomization.Gaussian.Joint.mp_le_VAt
+#check Rerandomization.Gaussian.Joint.feasible_iff
+#print axioms Rerandomization.Gaussian.Joint.feasible_iff
+#check Rerandomization.Gaussian.Joint.feasible_eventAt
+#print axioms Rerandomization.Gaussian.Joint.feasible_eventAt
+#check Rerandomization.Gaussian.Joint.continuousOn_xAt_Icc
+#print axioms Rerandomization.Gaussian.Joint.continuousOn_xAt_Icc
+#check Rerandomization.Gaussian.Joint.continuous_G_exp
+#print axioms Rerandomization.Gaussian.Joint.continuous_G_exp
+#check Rerandomization.Gaussian.Joint.continuousOn_LAt
+#print axioms Rerandomization.Gaussian.Joint.continuousOn_LAt
+#check Rerandomization.Gaussian.Joint.continuousOn_VAt
+#print axioms Rerandomization.Gaussian.Joint.continuousOn_VAt
+
+#check Rerandomization.Gaussian.Joint.xAt_contDiffAt
+#check Rerandomization.Gaussian.Joint.yAt_contDiffAt
+#check Rerandomization.Gaussian.Joint.branch_thresholds
+#check Rerandomization.Gaussian.Joint.branch_loss_deriv
+#check Rerandomization.Gaussian.Joint.branch_regular
+#check Rerandomization.Gaussian.Joint.branch_signs
+#check Rerandomization.Gaussian.Joint.branch_directions
+#print axioms Rerandomization.Gaussian.Joint.xAt_contDiffAt
+#print axioms Rerandomization.Gaussian.Joint.yAt_contDiffAt
+#print axioms Rerandomization.Gaussian.Joint.branch_thresholds
+#print axioms Rerandomization.Gaussian.Joint.branch_loss_deriv
+#print axioms Rerandomization.Gaussian.Joint.branch_regular
+#print axioms Rerandomization.Gaussian.Joint.branch_signs
+#print axioms Rerandomization.Gaussian.Joint.branch_directions
+
+#check Rerandomization.Gaussian.Joint.floor_ae_iff
+#print axioms Rerandomization.Gaussian.Joint.floor_ae_iff
+#check Rerandomization.Gaussian.Joint.left_floor_iff
+#print axioms Rerandomization.Gaussian.Joint.left_floor_iff
+#check Rerandomization.Gaussian.Joint.right_floor_iff
+#print axioms Rerandomization.Gaussian.Joint.right_floor_iff
+#check Rerandomization.Gaussian.Joint.one_threshold_event
+#print axioms Rerandomization.Gaussian.Joint.one_threshold_event
+#check Rerandomization.Gaussian.Joint.score_eq_of_ae
+#print axioms Rerandomization.Gaussian.Joint.score_eq_of_ae
+#check Rerandomization.Gaussian.Joint.interior_ne_unit
+#print axioms Rerandomization.Gaussian.Joint.interior_ne_unit
+#check Rerandomization.Gaussian.Joint.interior_ne_ellipsoid
+#print axioms Rerandomization.Gaussian.Joint.interior_ne_ellipsoid
+#check Rerandomization.Gaussian.Joint.two_threshold_iff
+#print axioms Rerandomization.Gaussian.Joint.two_threshold_iff
+#check Rerandomization.Gaussian.Joint.two_threshold_ne_interior
+#print axioms Rerandomization.Gaussian.Joint.two_threshold_ne_interior

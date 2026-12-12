@@ -32,6 +32,8 @@ lake env lean Examples.lean
 | Whitening / 白色化 | [SpectralMap](Rerandomization/SpectralMap.lean) · [GaussianMap](Rerandomization/GaussianMap.lean) · [OriginalMoments](Rerandomization/OriginalMoments.lean) |
 | Two-threshold moments / 二閾値の分散復元 | [JointVariance](Rerandomization/JointVariance.lean) · `joint_variance`, `one_variance` |
 | Contour / 等確率曲線 | [ContourQuantile](Rerandomization/ContourQuantile.lean) · [JointDifferential](Rerandomization/JointDifferential.lean) · [ContourSigns](Rerandomization/ContourSigns.lean) · [Contour](Rerandomization/Contour.lean) |
+| Thresholds and feasibility / 閾値と実行可能性 | [ContourImplicit](Rerandomization/ContourImplicit.lean) · [ContourBranch](Rerandomization/ContourBranch.lean) · [ContourFeasibility](Rerandomization/ContourFeasibility.lean) |
+| Proposition 2, two thresholds / 命題2の二閾値部分 | [TwoThresholdEquivalence](Rerandomization/TwoThresholdEquivalence.lean) · `two_threshold_iff` |
 | Section 4 / 第4節 | [EllipsoidProportionality](Rerandomization/EllipsoidProportionality.lean) · `formEvent_ae_iff` · [FiniteCounterexample](Rerandomization/FiniteCounterexample.lean) · `minima`, `bias` |
 
 **Gaussian optimum.** For a centered Gaussian law in positive finite dimension with positive definite covariance, the theorem quantifies over Borel acceptance sets of probability p, with 0 < p < 1. It covers feasibility, attainment and uniqueness up to null sets. The corollary identifies the same minimizer for the centered loss. [CheckTheorem.lean](CheckTheorem.lean) expands the definitions and checks the implications.
@@ -42,6 +44,10 @@ lake env lean Examples.lean
 
 **二閾値。** 異なる重みが二つ以上ある場合は固有値に対応する半直線上も含めて一次偏微分の連続性を示します。重みが一つのときは折れ点でカイ二乗分布関数の比を用います。
 
-**Limits.** The contour optimality theorem in this release is conditional. It takes a differentiable branch, regularity, continuity and feasibility as inputs. The release includes the proportionality criterion for ellipsoids and the four-unit counterexample, but only part of Proposition 2. Numerical error bounds for the Python implementation and statistical performance on other populations are outside the proof.
+**Contours.** For at least two distinct eigenvalues, the proofs construct a differentiable threshold pair at fixed acceptance probability. On the normalized interval for the threshold ratio, `branch_directions` proves that the first threshold decreases strictly and the loss increases strictly. The maximum variance ratio is continuous. Its monotonicity is not assumed.
 
-**範囲の限界。** 等確率曲線の最適性定理には枝の微分可能性、正則性、連続性、実行可能性の仮定が残ります。第4節では楕円体が一致する比例条件と4人の反例を検証し、命題2の形式化は一部に限られます。Python の計算誤差や他の集団での統計的性能は形式検証の対象外です。
+**等確率曲線。** 固有値が二種類以上のとき、採択率を固定した等確率曲線上で二つの閾値が微分可能であることを示します。比の正規化区間では第1閾値は狭義減少、損失は狭義増加です。最大分散比については連続性を示し、単調性は仮定しません。
+
+**Limits.** The general contour theorem `optimal_on_contour` takes regularity, continuity and feasibility as inputs. The Gaussian results above provide these ingredients separately. Section 4 coverage includes proportionality of ellipsoid weights, the two-threshold equivalence criterion and the four-unit counterexample. The ridge and weighted-sum cases of Proposition 2, numerical error in the Python implementation and performance on other populations are outside this release's formal claims.
+
+**範囲の限界。** 等確率曲線の最適性に関する一般定理は、正則性・連続性・実行可能性を引数に取ります。ガウスモデルでの各条件の証明を個別に収録しています。第4節では楕円体の重みの比例条件、二閾値則の一致条件、4人の反例を検証しています。命題2のリッジ型と加重和の部分、Python の計算誤差、他の集団での統計的性能はこの版の形式検証範囲に含めていません。

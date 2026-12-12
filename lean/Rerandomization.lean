@@ -35,3 +35,6 @@ import Rerandomization.EllipsoidProportionality
 import Rerandomization.ContourSigns
 import Rerandomization.ContourQuantile
 import Rerandomization.FiniteCounterexample
+import Rerandomization.ContourFeasibility
+import Rerandomization.ContourBranch
+import Rerandomization.TwoThresholdEquivalence
