@@ -1,0 +1,19 @@
+case digits kind status V-tau(lo) V-tau(hi) gap(hi) [display rounded]
+base 30 boundary pending -8.555654e-21 8.441201e-21 6.544086e-21
+base 30 interior feasible -2.215815e-11 -2.215815e-11 1.694843e-11
+other_p 30 boundary pending -3.937214e-21 4.219675e-21 1.110743e-20
+other_p 30 interior feasible -5.719816e-12 -5.719816e-12 1.613641e-11
+isotropic 30 unfloored feasible -0.07345188 -0.07345188 0
+inactive 30 unfloored feasible -0.0632707 -0.0632707 0
+impossible 30 ball infeasible 0.006548121 0.006548121 -0.05500422
+base 50 boundary pending -8.178567e-41 8.818288e-41 6.255658e-41
+base 50 interior feasible -2.215815e-21 -2.215815e-21 1.694843e-21
+other_p 50 boundary pending -4.019141e-41 4.137748e-41 1.133856e-40
+other_p 50 interior feasible -5.719816e-22 -5.719816e-22 1.613641e-21
+isotropic 50 unfloored feasible -0.07345188 -0.07345188 0
+inactive 50 unfloored feasible -0.0632707 -0.0632707 0
+impossible 50 ball infeasible 0.006548121 0.006548121 -0.05500422
+joint z .57705602121 V-tau bound 1.3818655838654778e-12 L bound 0.42399037622625024
+joint z .57705602123 V-tau bound -1.874303615678738e-12 L bound 0.4239903762324522
+common t 291679087583/549755813888 lower > .34633551897522
+directional t 410943590379/549755813888 lower > .40695593184219

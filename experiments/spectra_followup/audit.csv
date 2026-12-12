@@ -1,0 +1,33 @@
+id,original,floor_before,joint_before,floor_s,joint_s,baseline_s,floor_reason,joint_reason,floor_after,joint_after,active5,candidate,extra_s
+two-0.01-low,True,numerical,numerical,0.0,0.0,0.0,unchanged,unchanged,numerical,numerical,True,True,0.0
+two-0.01-high,True,numerical,numerical,0.0,0.0,0.0,unchanged,unchanged,numerical,numerical,True,True,0.0
+two-0.05-low,True,numerical,numerical,0.0,0.0,0.0,unchanged,unchanged,numerical,numerical,True,True,0.0
+two-0.05-high,True,numerical,numerical,0.0,0.0,0.0,unchanged,unchanged,numerical,numerical,True,True,0.0
+mild-0.01-low,True,certified,numerical,0.0,0.0,0.0,unchanged,unchanged,certified,numerical,True,True,0.0
+mild-0.01-high,True,certified,numerical,0.0,0.0,0.0,unchanged,unchanged,certified,numerical,True,True,0.0
+mild-0.05-low,True,certified,numerical,0.0,0.0,0.0,unchanged,unchanged,certified,numerical,True,True,0.0
+mild-0.05-high,True,certified,numerical,0.0,0.0,0.0,unchanged,unchanged,certified,numerical,True,True,0.0
+spread-0.01-low,True,certified,numerical,0.0,0.0,0.0,unchanged,unchanged,certified,numerical,True,True,0.0
+spread-0.01-high,True,certified,numerical,0.0,0.0,0.0,unchanged,unchanged,certified,numerical,True,True,0.0
+spread-0.05-low,True,certified,numerical,0.0,0.0,0.0,unchanged,unchanged,certified,numerical,True,True,0.0
+spread-0.05-high,True,certified,numerical,0.0,0.0,0.0,unchanged,unchanged,certified,numerical,True,True,0.0
+upper-0.01-low,True,certified,numerical,0.0,0.0,0.0,unchanged,unchanged,certified,numerical,True,True,0.0
+upper-0.01-high,True,certified,numerical,0.0,0.0,0.0,unchanged,unchanged,certified,numerical,True,True,0.0
+upper-0.05-low,True,certified,numerical,0.0,0.0,0.0,unchanged,unchanged,certified,numerical,True,True,0.0
+upper-0.05-high,True,certified,numerical,0.0,0.0,0.0,unchanged,unchanged,certified,numerical,True,True,0.0
+skew-0.01-low,False,numerical,unresolved,0.0,22.53511087500374,0.05660345798241906,unchanged,width,numerical,unresolved,False,True,22.591714332986157
+skew-0.01-high,False,pending,unresolved,0.06576408300315961,8.68811387498863,0.05107366599258967,angular agreement and numerical slack,width,numerical,unresolved,False,True,8.80495162398438
+skew-0.05-low,False,numerical,unresolved,0.0,22.443744958989555,0.0582010829821229,unchanged,width,numerical,unresolved,False,True,22.501946041971678
+skew-0.05-high,False,pending,unresolved,0.04820729198399931,8.12568625001586,0.07532595898373984,angular agreement and numerical slack,width,numerical,unresolved,False,True,8.2492195009836
+large-0.01-low,False,numerical,unresolved,0.0,34.081238375016255,0.08226274998742156,unchanged,width,numerical,unresolved,False,True,34.16350112500368
+large-0.01-high,False,pending,unresolved,0.08705762500176206,25.88746550003998,0.04390233301091939,angular agreement and numerical slack,width,numerical,unresolved,False,True,26.01842545805266
+large-0.05-low,False,numerical,unresolved,0.0,30.493357166007627,0.0651932499895338,unchanged,width,numerical,unresolved,False,True,30.55855041599716
+large-0.05-high,False,pending,unresolved,0.07920879198354669,26.241394125972874,0.04930954199517146,angular agreement and numerical slack,width,numerical,unresolved,False,True,26.369912459951593
+near-0.01-low,False,numerical,unresolved,0.0,118.67766441701679,0.24677949998294935,unchanged,width,numerical,unresolved,False,True,118.92444391699973
+near-0.01-high,False,numerical,unresolved,0.0,121.09591879200889,0.24230079201515764,unchanged,width,numerical,unresolved,False,True,121.33821958402405
+near-0.05-low,False,numerical,unresolved,0.0,110.46560779199353,0.22754666599212214,unchanged,width,numerical,unresolved,False,True,110.69315445798566
+near-0.05-high,False,numerical,unresolved,0.0,117.44344437500695,0.24829291700734757,unchanged,width,numerical,unresolved,False,True,117.6917372920143
+four-0.01-low,False,pending,unresolved,3.2335887079825625,39.38057279199711,0.05749079197994433,angular agreement and numerical slack,width,numerical,unresolved,False,True,42.67165229195962
+four-0.01-high,False,pending,unresolved,2.6543925419973675,12.470864792005159,0.14790187499602325,angular agreement and numerical slack,width,numerical,unresolved,False,True,15.27315920899855
+four-0.05-low,False,pending,unresolved,3.0374862080207095,50.87346033300855,0.11476958298590034,angular agreement and numerical slack,width,numerical,unresolved,False,True,54.02571612401516
+four-0.05-high,False,pending,unresolved,2.099028458003886,22.162390124984086,0.1123954170034267,angular agreement and numerical slack,width,numerical,unresolved,False,True,24.3738139999914

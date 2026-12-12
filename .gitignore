@@ -1,0 +1,15 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+dist/
+.lake/
+node_modules/
+data/raw/
+.env
+.env.*
+[nN]ote/
+[nN]otes/
+[tT]ickets/

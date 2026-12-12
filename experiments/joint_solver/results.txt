@@ -1,0 +1,44 @@
+reference  lam=(0.1, 0.5, 2.4) n=(2, 2, 2) p=0.01 tau=0.18 z_tol=1e-11 max_splits=128
+  bisection status=joint stop=width candidate_feasible=True optimality=numerical
+  points=40 cdf=427 rectangle_moments=0 splits=38 intervals={'bracket': 1}
+  z=0.5770560212196869 x=1.187624239051305 y=0.6853257180910041 F=0.009999999999999997 F-p=-3.47e-18
+  v=[0.1799999999998164, 0.1497406198873885, 0.04963536590456862] L=0.4239903762292812 V=0.1799999999998164 V-tau=-1.84e-13
+  numerical z*=[0.5770560212113195, 0.5770560212196869] L*=[0.4239903762274441, 0.4239903762292812]
+  certified joint loss bounds (rounded)=[0.4239903762262502, 0.4239903762324522] candidate inside=True
+
+two  lam=(0.1, 2.4) n=(2, 4) p=0.01 tau=0.18 z_tol=1e-11 max_splits=128
+  bisection status=joint stop=width candidate_feasible=True optimality=numerical
+  points=40 cdf=386 rectangle_moments=0 splits=38 intervals={'bracket': 1}
+  z=1.209969200592968 x=1.118627917706578 y=1.353505327348405 F=0.01 F-p=0
+  v=[0.1799999999994374, 0.08525140040987154] L=0.8544134439346542 V=0.1799999999994374 V-tau=-5.63e-13
+  numerical z*=[1.209969200584601, 1.209969200592968] L*=[0.8544134439327866, 0.8544134439346542]
+
+singular  lam=(0.1, 0.5, 2.4) n=(1, 2, 1) p=0.01 tau=0.07 z_tol=1e-05 max_splits=128
+  rectangles status=unresolved stop=width candidate_feasible=True optimality=unresolved
+  points=31 cdf=295 rectangle_moments=94 splits=28 intervals={'excluded': 18, 'width': 1, 'later': 11}
+  z=0.6315208435058592 x=0.3684529437266371 y=0.2326857138144627 F=0.009999999999999998 F-p=-1.73e-18
+  v=[0.06999989768729555, 0.06366963500429815, 0.02153363833016926] L=0.1223503567654339 V=0.06999989768729555 V-tau=-1.02e-07
+  numerical z*=[0.6315135955810546, 0.6315208435058592] L*=[0.1223500052274218, 0.1223503567654339]
+  pending width z=[0.6315135955810546, 0.6315208435058592] V=[0.06999963674760568, 0.07000056303820043]
+
+close  lam=(1.0, 1.0000000001, 2.0) n=(1, 2, 1) p=0.01 tau=0.054 z_tol=0.0001 max_splits=64
+  rectangles status=unresolved stop=width candidate_feasible=True optimality=unresolved
+  points=28 cdf=241 rectangle_moments=90 splits=25 intervals={'excluded': 18, 'width': 2, 'later': 7}
+  z=1.239440918044806 x=0.3164602188625247 y=0.3922337441916279 F=0.009999999999999995 F-p=-5.2e-18
+  v=[0.05399999024477028, 0.05399999024420221, 0.03670157115081635] L=0.2354031130456074 V=0.05399999024477028 V-tau=-9.76e-09
+  numerical z*=[1.239318847732318, 1.239440918044806] L*=[0.2354009907578536, 0.2354031130456074]
+  pending width z=[1.239318847732318, 1.239379882888562] V=[0.05399991666470438, 0.05400296934263422]
+  pending width z=[1.239379882888562, 1.239440918044806] V=[0.05399894848997049, 0.05400200055935727]
+
+budget  lam=(0.1, 0.5, 2.4) n=(1, 2, 1) p=0.01 tau=0.07 z_tol=1e-05 max_splits=0
+  rectangles status=unresolved stop=budget candidate_feasible=True optimality=unresolved
+  points=3 cdf=22 rectangle_moments=4 splits=0 intervals={'budget': 2}
+  z=2.4 x=0.2971094805065319 y=0.7130627532156766 F=0.01 F-p=0
+  v=[0.04889923930049114, 0.04889923930049114, 0.04889923930049114] L=0.171147337551719 V=0.04889923930049114 V-tau=-0.0211
+  numerical z*=[0.1, 2.4] L*=[0.09961868956758099, 0.171147337551719]
+  pending budget z=[0.1, 0.5] V=[0.06318642402645927, 0.4467153848085509]
+  pending budget z=[0.5, 2.4] V=[0.03908801309715856, 0.1191373174006916]
+
+infeasible  lam=(0.1, 0.5, 2.4) n=(1, 2, 1) p=0.01 tau=0.04 z_tol=1e-05 max_splits=128
+  endpoints status=infeasible stop=below ball minimum candidate_feasible=False optimality=inapplicable
+  points=1 cdf=1 rectangle_moments=0 splits=0 intervals={}

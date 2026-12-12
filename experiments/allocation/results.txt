@@ -1,0 +1,27 @@
+3.15.2 Darwin arm64 numpy 2.5.5
+rows=((0, 0), (0, 0), (1, 2), (1, 1), (2, 0), (2, 3), (3, 2), (4, 5), (4, 3), (5, 4))
+x=0.6 y=0.45 draws=10000 repeats=5 seed=20261212
+
+5+5  accepted=46/252  mass=1/46  X-only=14  Y-only=14  min_gap=0.0329779
+all ranks matched once, max abs errors (mu,K) 7.240584943207542e-18 0.0
+mu [0. 0.]
+K [[0.0793950851 0.061934665 ]
+ [0.061934665  0.0782608696]]
+count observed=46 empirical_TV=0.0257391 max_abs_mu=0.000361158 max_abs_K=0.000500875
+reject observed=46 empirical_TV=0.0224 max_abs_mu=0.00150599 max_abs_K=0.000756329
+count build_ms=0.226 live_B=5048 peak_B=79832
+count stream_ms=5.535 peak_extra_B=440 total_ms=5.761
+reject stream_ms=101.876 peak_extra_B=7016 total_ms=101.876
+reject trials [55097, 55733, 54167, 54890, 55160]
+
+3+7  accepted=18/120  mass=1/18  X-only=7  Y-only=12  min_gap=0.00740905
+all ranks matched once, max abs errors (mu,K) 1.3877787807814457e-17 2.7755575615628914e-17
+mu [-0.061297476   0.0652050664]
+K [[0.0383406181 0.0485338585]
+ [0.0485338585 0.0892857143]]
+count observed=18 empirical_TV=0.0145444 max_abs_mu=0.00247779 max_abs_K=0.00095852
+reject observed=18 empirical_TV=0.0125556 max_abs_mu=1.75136e-05 max_abs_K=3.40138e-05
+count build_ms=0.139 live_B=2640 peak_B=39376
+count stream_ms=5.069 peak_extra_B=392 total_ms=5.215
+reject stream_ms=107.720 peak_extra_B=6856 total_ms=107.720
+reject trials [67171, 65528, 66156, 66664, 66644]

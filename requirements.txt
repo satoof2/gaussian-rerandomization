@@ -1,0 +1,6 @@
+# Install the joint distribution solver at the version used by the pilot.
+hgm-gaussian-quadratic-forms @ git+https://github.com/satoof2/hgm-gaussian-quadratic-forms.git@9cf405692e452a7d87e93057b4a89cb70006c1c6
+mpmath==1.3.0
+numpy==2.5.5
+scipy==1.18.1
+sympy==1.14.0

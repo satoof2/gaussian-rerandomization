@@ -1,0 +1,40 @@
+macOS-26.6.2-arm64-arm-64bit-Mach-O Python 3.15.2 NumPy 2.5.5 SciPy 1.18.1
+size 25000 repeats 5 eigenvalues [0.1 0.1 0.5 0.5 2.4 2.4]
+
+pilot x=1.134419243394843 y=0.7248337129728717 seed=20261212
+reference F 0.01 v [0.16894441 0.14657879 0.05358258] L 0.43756407 V 0.16894441
+reject total_ms [ 91.969  90.501  89.634 100.67  100.332] median_ms 91.969
+  first accepted/proposed 25036/2498560 rate 0.0100202 expected 0.0100000
+  violations 0 max_abs_mean_xi 0.0016759 max_abs_cov_error_xi 0.0019628
+  v [0.16870117 0.1459255  0.05376702] SE [0.00075881 0.00071777 0.00022322]
+  L 0.43774744 SE 0.00105963 V_block 0.16870117 V_full 0.17008521
+  rectangle 0.509960 target 0.511169 SE 0.003161 radial_PIT_KS 0.004953
+direction total_ms [14.93  16.316 13.467 12.447 12.98 ] median_ms 13.467
+  first accepted/proposed 28774/57344 rate 0.5017787 expected 0.5000000
+  violations 0 max_abs_mean_xi 0.0029409 max_abs_cov_error_xi 0.0021443
+  v [0.17043735 0.1468595  0.05339419] SE [0.00076055 0.00072757 0.00022276]
+  L 0.43723910 SE 0.00106279 V_block 0.17043735 V_full 0.17239399
+  rectangle 0.508640 target 0.511169 SE 0.003161 radial_PIT_KS 0.005914
+two_sample_KS X 0.010840
+two_sample_KS Y 0.006840
+two_sample_KS Y/X 0.013680
+two_sample_KS projection 0.008000
+
+loose x=8.0 y=7.0 seed=20261222
+reference F 0.618759217387 v [0.78561387 0.75825043 0.49186832] L 3.27634114 V 0.78561387
+reject total_ms [2.219 1.827 1.766 1.745 2.034] median_ms 1.827
+  first accepted/proposed 25395/40960 rate 0.6199951 expected 0.6187592
+  violations 0 max_abs_mean_xi 0.0085587 max_abs_cov_error_xi 0.0131126
+  v [0.7924205  0.75709255 0.49131018] SE [0.00430315 0.00420596 0.00224779]
+  L 3.27386550 SE 0.01093044 V_block 0.79242050 V_full 0.80321557
+  rectangle 0.751120 target 0.750960 SE 0.002735 radial_PIT_KS 0.005717
+direction total_ms [8.865 9.254 8.589 8.992 9.159] median_ms 8.992
+  first accepted/proposed 26803/32768 rate 0.8179626 expected 0.8121301
+  violations 0 max_abs_mean_xi 0.0077781 max_abs_cov_error_xi 0.0097558
+  v [0.77682793 0.75948986 0.49026261] SE [0.00428516 0.00423706 0.00223951]
+  L 3.26811599 SE 0.01092982 V_block 0.77682793 V_full 0.79038884
+  rectangle 0.752720 target 0.750960 SE 0.002735 radial_PIT_KS 0.005804
+two_sample_KS X 0.010800
+two_sample_KS Y 0.005880
+two_sample_KS Y/X 0.009040
+two_sample_KS projection 0.005720

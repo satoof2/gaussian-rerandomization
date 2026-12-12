@@ -1,0 +1,180 @@
+macOS-26.6.2-arm64-arm-64bit-Mach-O arm64 3.15.2 numpy 2.5.5 scipy 1.18.1
+lambda 0.1 0.5 2.4 counts 2 2 2 p 0.01 absolute F tolerance 1e-10 absolute x,y,L,V,vi tolerance 1e-08
+pilot 21: max abs(F-p), max component error vs hgm.initial 3.372128964951315e-14 2.2149513126401565e-13
+reference spot check max abs(F,L,V,v1,v2,v3) [1.21430643e-17 2.22044605e-16 7.21644966e-16 7.21644966e-16
+ 1.11022302e-16 5.55111512e-17]
+
+pilot n=21
+direct total ms sorted 2.061 2.073 2.1 2.101 2.502
+  median ms setup=0.031 direct=2.008 total=2.100
+  counts cdf=204 roots=21 direct=21
+  audit ms=5.259 total+audit ms=7.359
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.11e-16 3.886e-15 4.219e-15 2.109e-15 4.718e-16 4.718e-16 3.886e-16 3.192e-16
+  fallback=0 failed=0/21 (0.00%)
+warm total ms sorted 1.738 1.748 1.793 1.847 1.848
+  median ms setup=0.023 warm=1.708 total=1.793
+  counts cdf=111 roots=21 warm=21
+  audit ms=4.947 total+audit ms=6.740
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 6.939e-17 4.663e-15 3.109e-15 1.332e-15 5.829e-16 5.829e-16 2.22e-16 2.22e-16
+  fallback=0 failed=0/21 (0.00%)
+reuse total ms sorted 1.386 1.393 1.409 1.455 1.752
+  median ms setup=0.020 shared_rule=0.139 reuse=1.197 total=1.409
+  counts cdf=206 roots=21 reuse=21
+  audit ms=5.097 total+audit ms=6.506
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.11e-16 3.886e-15 4.219e-15 2.998e-15 4.718e-16 4.718e-16 6.106e-16 5.551e-16
+  fallback=0 failed=0/21 (0.00%)
+interpolate total ms sorted 3.648 3.727 3.755 3.864 3.881
+  median ms setup=0.022 interpolate=0.105 nodes=2.295 check=1.239 total=3.755
+  counts cdf=246 roots=24 nodes=25 checks=21
+  audit ms=5.109 total+audit ms=8.864
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.284e-16 4.552e-15 5.329e-15 8.049e-14 5.773e-15 5.773e-15 7.438e-15 1.851e-14
+  fallback=0 failed=0/21 (0.00%)
+hgm total ms sorted 3.607 4.088 4.162 4.167 4.324
+  median ms setup=0.018 init=0.119 ode=2.186 check=1.768 total=4.162
+  counts seeds=1 cdf=32 roots=1 rhs=152 checks=21
+  audit ms=4.964 total+audit ms=9.125
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 3.373e-14 1.402e-12 1.314e-12 1.328e-12 2.572e-12 2.572e-12 5.681e-13 7.871e-14
+  fallback=0 failed=0/21 (0.00%)
+
+ascending n=262
+direct total ms sorted 26.97 27.028 27.08 27.227 28.475
+  median ms setup=0.031 single=0.140 guard=0.498 direct=25.824 total=27.080
+  counts cdf=2840 roots=261 single=2 guard=5 direct=255
+  audit ms=67.610 total+audit ms=94.690
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.717e-16 1.821e-14 6.661e-15 2.776e-15 2.054e-15 2.054e-15 8.604e-16 4.996e-16
+  fallback=0 failed=0/262 (0.00%)
+warm total ms sorted 21.662 21.799 22.008 22.205 22.591
+  median ms setup=0.035 single=0.147 guard=0.528 warm=20.620 total=22.008
+  counts cdf=1326 roots=261 single=2 guard=5 warm=255
+  audit ms=64.697 total+audit ms=86.704
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 9.454e-16 3.086e-14 5.995e-14 2.22e-14 3.636e-15 3.636e-15 3.567e-15 3.733e-15
+  fallback=0 failed=0/262 (0.00%)
+reuse total ms sorted 18.395 18.588 18.864 18.993 19.351
+  median ms setup=0.102 shared_rule=0.170 single=0.268 guard=0.636 reuse=17.076 total=18.864
+  counts cdf=2844 roots=261 single=2 guard=5 reuse=255
+  audit ms=64.252 total+audit ms=83.116
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.631e-16 1.599e-14 6.883e-15 4.33e-15 2.609e-15 2.609e-15 9.437e-16 8.465e-16
+  fallback=0 failed=0/262 (0.00%)
+interpolate total ms sorted 21.612 21.643 22.085 23.21 23.546
+  median ms setup=0.032 single=0.139 guard=0.553 interpolate=0.315 nodes=5.061 check=15.251 total=22.085
+  counts cdf=854 roots=55 single=2 guard=5 nodes=50 checks=255
+  audit ms=66.624 total+audit ms=88.709
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.839e-16 2.354e-14 8.882e-15 8.304e-14 1.399e-14 1.399e-14 7.716e-15 1.908e-14
+  fallback=0 failed=0/262 (0.00%)
+hgm total ms sorted 35.208 35.293 35.622 35.733 35.794
+  median ms setup=0.034 single=0.143 guard=0.571 init=0.166 ode=18.585 check=15.314 restart=0.141 total=35.622
+  counts cdf=348 roots=8 single=2 guard=5 seeds=2 rhs=1306 checks=255
+  audit ms=65.164 total+audit ms=100.786
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 3.503e-13 1.725e-11 8.558e-12 5.416e-12 2.276e-11 2.276e-11 2.618e-12 1.518e-12
+  fallback=0 failed=0/262 (0.00%)
+
+descending n=262
+direct total ms sorted 27.028 27.26 27.819 27.937 28.42
+  median ms setup=0.034 single=0.125 guard=0.496 direct=26.549 total=27.819
+  counts cdf=2840 roots=261 single=2 guard=5 direct=255
+  audit ms=64.945 total+audit ms=92.764
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.717e-16 1.821e-14 6.661e-15 2.776e-15 2.054e-15 2.054e-15 8.604e-16 4.996e-16
+  fallback=0 failed=0/262 (0.00%)
+warm total ms sorted 21.863 22.168 22.28 22.391 22.397
+  median ms setup=0.033 single=0.139 guard=0.541 warm=20.922 total=22.280
+  counts cdf=1345 roots=261 single=2 guard=5 warm=255
+  audit ms=69.191 total+audit ms=91.472
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 9.35e-16 3.064e-14 5.884e-14 2.198e-14 3.525e-15 3.525e-15 3.511e-15 3.747e-15
+  fallback=0 failed=0/262 (0.00%)
+reuse total ms sorted 18.362 18.483 19.188 19.761 20.108
+  median ms setup=0.028 shared_rule=0.136 single=0.154 guard=0.695 reuse=17.561 total=19.188
+  counts cdf=2844 roots=261 single=2 guard=5 reuse=255
+  audit ms=69.251 total+audit ms=88.439
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.631e-16 1.599e-14 6.883e-15 4.33e-15 2.609e-15 2.609e-15 9.437e-16 8.465e-16
+  fallback=0 failed=0/262 (0.00%)
+interpolate total ms sorted 21.802 22.11 22.237 22.491 23.306
+  median ms setup=0.032 single=0.167 guard=0.921 interpolate=0.271 nodes=4.915 check=15.241 total=22.237
+  counts cdf=854 roots=55 single=2 guard=5 nodes=50 checks=255
+  audit ms=64.344 total+audit ms=86.581
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.839e-16 2.354e-14 8.882e-15 8.304e-14 1.399e-14 1.399e-14 7.716e-15 1.908e-14
+  fallback=0 failed=0/262 (0.00%)
+hgm total ms sorted 36.697 36.847 37.259 38.029 38.316
+  median ms setup=0.034 single=0.137 guard=0.558 init=0.120 ode=19.501 check=16.077 restart=0.140 total=37.259
+  counts cdf=341 roots=8 single=2 guard=5 seeds=2 rhs=1411 checks=255
+  audit ms=67.003 total+audit ms=104.262
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.955e-12 3.857e-10 3.905e-11 1.081e-10 3.419e-11 3.419e-11 2.184e-10 2.268e-11
+  fallback=0 failed=0/262 (0.00%)
+
+ascending n=1030
+direct total ms sorted 104.237 104.942 105.108 105.573 108.641
+  median ms setup=0.034 single=0.140 guard=0.493 direct=102.284 total=105.108
+  counts cdf=11243 roots=1029 single=2 guard=5 direct=1023
+  audit ms=257.596 total+audit ms=362.704
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.717e-16 1.998e-14 8.882e-15 4.219e-15 2.054e-15 2.054e-15 9.437e-16 8.465e-16
+  fallback=0 failed=0/1030 (0.00%)
+warm total ms sorted 81.577 81.672 82.108 82.345 83.246
+  median ms setup=0.029 single=0.129 guard=0.528 warm=79.075 total=82.108
+  counts cdf=4996 roots=1029 single=2 guard=5 warm=1023
+  audit ms=246.420 total+audit ms=328.528
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 9.784e-16 3.32e-14 4.485e-14 2.065e-14 4.247e-15 4.247e-15 4.136e-15 3.261e-15
+  fallback=0 failed=0/1030 (0.00%)
+reuse total ms sorted 68.936 70.029 70.082 70.668 99.222
+  median ms setup=0.032 shared_rule=0.158 single=0.148 guard=0.589 reuse=67.031 total=70.082
+  counts cdf=11228 roots=1029 single=2 guard=5 reuse=1023
+  audit ms=248.137 total+audit ms=318.219
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.665e-16 1.821e-14 8.882e-15 4.33e-15 2.609e-15 2.609e-15 1.138e-15 8.465e-16
+  fallback=0 failed=0/1030 (0.00%)
+interpolate total ms sorted 67.708 67.817 67.854 67.987 81.162
+  median ms setup=0.031 single=0.137 guard=0.554 interpolate=0.452 nodes=4.808 check=59.628 total=67.854
+  counts cdf=1622 roots=55 single=2 guard=5 nodes=50 checks=1023
+  audit ms=256.369 total+audit ms=324.222
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.839e-16 2.62e-14 9.548e-15 8.304e-14 1.438e-14 1.438e-14 7.827e-15 1.908e-14
+  fallback=0 failed=0/1030 (0.00%)
+hgm total ms sorted 84.246 84.38 84.902 86.522 88.579
+  median ms setup=0.033 single=0.139 guard=0.536 init=0.171 ode=21.305 check=60.397 restart=0.124 total=84.902
+  counts cdf=1116 roots=8 single=2 guard=5 seeds=2 rhs=1549 checks=1023
+  audit ms=276.496 total+audit ms=361.399
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 5.54e-13 2.89e-11 1.308e-11 6.463e-12 3.383e-11 3.383e-11 4.704e-12 2.129e-12
+  fallback=0 failed=0/1030 (0.00%)
+
+reverse stress n=9
+direct total ms sorted 0.941 0.946 0.981 0.994 0.999
+  median ms setup=0.023 direct=0.931 total=0.981
+  counts cdf=100 roots=9 direct=9
+  audit ms=2.245 total+audit ms=3.226
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 6.245e-17 3.109e-15 1.554e-15 2.109e-15 7.772e-16 7.772e-16 4.996e-16 4.718e-16
+  fallback=0 failed=0/9 (0.00%)
+warm total ms sorted 0.824 0.858 0.868 0.87 0.914
+  median ms setup=0.019 warm=0.822 total=0.868
+  counts cdf=58 roots=9 warm=9
+  audit ms=2.151 total+audit ms=3.019
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 1.162e-16 5.773e-15 2.887e-15 2.109e-15 1.277e-15 1.277e-15 4.996e-16 4.718e-16
+  fallback=0 failed=0/9 (0.00%)
+reuse total ms sorted 0.772 0.8 0.844 0.862 0.865
+  median ms setup=0.022 shared_rule=0.144 reuse=0.649 total=0.844
+  counts cdf=99 roots=9 reuse=9
+  audit ms=2.203 total+audit ms=3.047
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 6.245e-17 3.109e-15 1.554e-15 1.665e-15 9.992e-16 9.992e-16 4.441e-16 3.886e-16
+  fallback=0 failed=0/9 (0.00%)
+interpolate total ms sorted 5.672 5.789 5.879 6.224 6.844
+  median ms setup=0.022 interpolate=0.196 nodes=4.955 check=0.592 total=5.879
+  counts cdf=540 roots=49 nodes=50 checks=9
+  audit ms=2.211 total+audit ms=8.090
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 5.725e-17 4.441e-15 1.443e-15 4.058e-14 2.776e-15 2.776e-15 3.941e-15 9.381e-15
+  fallback=0 failed=0/9 (0.00%)
+hgm total ms sorted 23.246 23.31 23.321 23.505 23.723
+  median ms setup=0.026 init=0.109 ode=21.904 check=0.662 fallback=0.422 restart=0.124 total=23.321
+  counts seeds=2 cdf=72 roots=6 rhs=1699 checks=9 fallback=4
+  audit ms=2.234 total+audit ms=25.555
+  max |F-p| |dx| |dy| |dL| |dV| |dv1| |dv2| |dv3| 2.735e-11 3.642e-09 5.463e-10 7.401e-10 5.844e-10 5.844e-10 2.303e-09 3.012e-10
+  rejected z 1.2 0.6 0.5002 0.10005
+  before fallback: failed among rejected=4/4 max abs errors 5.093e-09 2.496e-07 1.249e-07 3.405e-07 7.173e-08 7.173e-08 2.671e-08 7.949e-08
+  fallback=4 failed=0/9 (0.00%)
+
+Sensitivity vs direct angular solves, lambda=(0.5,1,1.5), z increasing
+n stop restart M2(left) M2(right) rhs fallback max raw |dx,dy| |dv| |dL| |dV|
+[2, 2, 2] 0.01 0.01 0.0327319 0.0323196 316 0 1.077e-13 3.239e-14 3.819e-14 2.445e-14
+[2, 2, 2] 0.0001 0.01 0.0338494 0.0323196 484 0 1.077e-13 3.27e-14 3.819e-14 2.459e-14
+[2, 2, 2] 1e-06 0.01 0.0338607 0.0323196 544 0 1.077e-13 3.265e-14 3.819e-14 2.474e-14
+[2, 2, 2] 0.01 0.0001 0.0327319 0.0338451 316 0 1.228e-13 3.239e-14 4.53e-14 2.445e-14
+[2, 2, 2] 0.01 1e-06 0.0327319 0.0338606 316 0 7.15e-13 6.322e-13 3.182e-13 4.134e-13
+[1, 2, 1] 0.01 0.01 0.1554388 0.1542929 820 0 6.906e-14 3.226e-13 3.428e-14 3.226e-13
+[1, 2, 1] 0.0001 0.01 0.3526252 0.1542929 1444 0 6.906e-14 3.226e-13 3.428e-14 3.226e-13
+[1, 2, 1] 1e-06 0.01 0.550392 0.1542929 2044 0 6.906e-14 3.226e-13 3.428e-14 3.226e-13
+[1, 2, 1] 0.01 0.0001 0.1554388 0.3525991 1204 0 4.124e-13 3.226e-13 1.324e-13 3.226e-13
+[1, 2, 1] 0.01 1e-06 0.1554388 0.5503916 1540 0 3.078e-12 1.322e-12 8.712e-13 1.322e-12

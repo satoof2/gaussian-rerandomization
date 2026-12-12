@@ -1,0 +1,12 @@
+{
+  "rules_sha256": "85d4a689682ec6afd2752e8fbd32aa0902b4b5e266ba538c0db9d17cfe263796",
+  "results_sha256": "d30aa33d6fb1df954f2cdd614940fe16a59c4a18dd4cedc03e6a3679a75d740c",
+  "controls": 260,
+  "zero_income": 92,
+  "unemployed": 92,
+  "missing": 0,
+  "random_exact_mse": {
+    "re78": 0.462653324535975,
+    "unem78": 0.003531105069566612
+  }
+}
