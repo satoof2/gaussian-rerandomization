@@ -1,5 +1,7 @@
 # Optimal Rerandomization under a Maximum Variance Ratio Constraint in the Gaussian Model
 
+satoof2
+
 **Abstract.** Suppose the covariate mean difference follows a centered Gaussian distribution with positive definite covariance. At a fixed acceptance probability, we cap the ratio of conditional to unconditional variance for every linear contrast. We minimize the conditional expected squared norm of the mean difference over all measurable acceptance sets. The variance ratio of the Mahalanobis ball is the feasibility threshold. Whenever feasible, the optimizer is an ellipsoid unique up to null sets, with weights $\max(\lambda_i,c)$ in whitened eigencoordinates. One scalar equation determines $c$ in the interior. We prove attainment of a dual bound without assuming symmetry and quantify the loss associated with a nonzero conditional mean. In a six-dimensional example, the minimum loss within the two-threshold family exceeded the optimum by 4.19%. In 30 calibration repetitions on one finite population, wider margins raised both the number passing the interval checks and the average loss. Differences in estimation error under synthetic potential outcomes changed sign across directions. When both potential outcomes were fixed at observed earnings, differences in root mean squared error were small. The data do not identify which rule would estimate the original treatment effect most precisely.
 
 ## 1. Average imbalance and worst-direction variance

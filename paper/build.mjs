@@ -1,11 +1,13 @@
-import { readFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { resolve } from 'node:path'
 import { marked } from 'marked'
 import katex from 'katex'
 import puppeteer from 'puppeteer-core'
+import { PDFDocument } from 'pdf-lib'
 
 process.chdir(fileURLToPath(new URL('.', import.meta.url)))
+const { author } = JSON.parse(readFileSync('package.json', 'utf8'))
 const css = `
 @page {size: A4; margin: 19mm 19mm 21mm}
 body {margin:0; color:#172635; font:10.7pt/1.47 Georgia,serif}
@@ -18,7 +20,8 @@ h3 {margin:12pt 0 5pt; font-size:12pt; color:#11685f}
 p {text-wrap:pretty;margin:6pt 0; widows:2; orphans:2}
 h1,h2,h3,p:has(+pre),p:has(+table),p:has(+.formula),p:has(+ul) {break-after:avoid}
 body:lang(ja) h2:last-of-type, body:lang(en) h2:nth-last-of-type(2) {break-before:page}
-h1+p {background:#f1f6f6; padding:10pt 12pt; font-size:96%}
+h1 + p {margin:0 0 10pt; font:600 11pt Arial,sans-serif; color:#116f6a; break-after:avoid}
+h1 + p + p {background:#f1f6f6; padding:10pt 12pt; font-size:96%}
 ul {padding-left:17pt; margin:5pt 0}
 li {margin:3pt 0}
 a {color:#096860;text-decoration:none}
@@ -55,6 +58,7 @@ try {
   for (const lang of ['ja', 'en']) {
     const path = resolve(lang, 'main.md')
     const md = readFileSync(path, 'utf8')
+    if (md.split('\n')[2] !== author) throw Error('Author mismatch in ' + path)
     const page = await browser.newPage()
     await page.setViewport({width:650,height:1000})
     await page.goto(pathToFileURL(path).href)
@@ -93,9 +97,12 @@ try {
       return [all('table').length, all('figure').length, all('.katex-display').length]
     })
     if (report.join() !== '10,1,22') throw Error('Unexpected counts '+report)
-    await page.pdf({path:resolve(lang,'main.pdf'),format:'A4',preferCSSPageSize:true,
+    const bytes = await page.pdf({format:'A4',preferCSSPageSize:true,
       printBackground:true,displayHeaderFooter:true,headerTemplate:'<span></span>',
       footerTemplate:'<div style="font:9px Arial;letter-spacing:1px;margin:0 19mm;color:#3f6775;width:100%">OPTIMAL RERANDOMIZATION &nbsp; / &nbsp; '+lang.toUpperCase()+'<span style="float:right" class="pageNumber"></span></div>'})
+    const pdf = await PDFDocument.load(bytes, {updateMetadata: false})
+    pdf.setAuthor(author)
+    writeFileSync(resolve(lang, 'main.pdf'), await pdf.save())
     console.log(lang, report)
     await page.close()
   }
