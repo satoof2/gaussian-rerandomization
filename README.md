@@ -8,6 +8,8 @@
 
 In a randomized experiment, we can draw assignments repeatedly and keep only those with good covariate balance. Suppose we can accept 1% of assignments. If we do not know which combination of covariates best predicts the outcome, how can we reduce the average imbalance while limiting the variance of **every** linear contrast?
 
+Imagine a job training trial with two baseline measurements, earnings in each of the previous two years. If the two are highly correlated, groups can differ substantially in average earnings but usually differ little in earnings growth. A rule that minimizes total squared imbalance can therefore do little to reduce the variance of the growth contrast relative to complete randomization. Yet growth might be the better predictor of earnings after training.
+
 Under a centered Gaussian model, we minimize the expected squared distance between the group means at a fixed acceptance probability. We cap each contrast's variance after acceptance relative to its variance before acceptance. Whenever feasible, the optimal acceptance region is an ellipsoid, unique up to Gaussian null sets.
 
 To construct it, whiten the mean difference in the eigenbasis of its covariance. For an eigenvalue λ, weight the squared coordinates by **max(λ, c)**. Choose the floor c to meet the variance cap, then accept scores below the prescribed probability quantile, including the boundary. As the cap tightens, the rule moves from a Euclidean ball to a Mahalanobis ball. A tighter cap than the latter achieves is infeasible.
@@ -16,9 +18,24 @@ To construct it, whiten the mean difference in the eigenbasis of its covariance.
 
 無作為化実験で群間の共変量の偏りを減らすため、割付を引き直し、条件を満たすものだけを採択します。たとえば割付全体の1%を採択できるとします。どの共変量の組み合わせが転帰をよく予測するか分からないとき、あらゆる方向の分散を抑えながら、平均的な偏りをどこまで小さくできるでしょうか。
 
+職業訓練の効果を調べる実験で、参加者の前年と前々年の所得を使って割付を決めるとします。両年の所得の相関が高いと、無作為に分けた二群の間で、所得水準には差が生じやすく、所得の前年差には差が生じにくくなります。群間差の二乗和を小さくするだけでは、もともとばらつきの小さい前年差について、群間差の分散がほとんど減らないことがあります。ところが、訓練後の所得をよく予測するのは、この前年差かもしれません。
+
 本研究は、群間の平均差が中心ガウス分布に従うモデルで、採択前に対する採択後の分散比に全方向共通の上限を設け、群間の平均二乗距離を最小化します。実行可能なら、最適な採択領域は零集合の差を除いて一意の楕円体です。
 
 共分散の固有基底で平均差を白色化し、各座標の二乗に **max(λ, c)** の重みを付けます。λ は対応する固有値です。分散上限に合わせて下限 c を調整し、重み付き二乗和が指定した採択率の分位点以下なら採択します。制約を厳しくすると、ユークリッド球からマハラノビス球に移ります。マハラノビス球の分散比を下回る上限は達成できません。
+
+## How this relates to earlier work / 先行研究との関係
+
+| Study / 研究 | Design question / 設計上の問い |
+|---|---|
+| [Morgan & Rubin (2012)](https://arxiv.org/abs/1207.5625) | How much does a Mahalanobis ball reduce variance across directions? / マハラノビス球で各方向の分散は一律にどれだけ減るか。 |
+| [Branson & Shao (2021)](https://stephaneshao.github.io/pdf/RR_published.pdf) | How can ridge regularization adjust the balance criterion for correlated covariates? / 共変量間の相関が強いとき、リッジ正則化でバランス指標をどう調整できるか。 |
+| [Schindl & Branson (2026)](https://arxiv.org/abs/2403.12815v3) | How does the choice of quadratic form affect balance and estimation precision? / 二次形式の選択がバランスと推定精度にどう影響するか。 |
+| **This study / 本研究** | At a fixed acceptance rate and variance cap, which measurable acceptance set minimizes mean squared imbalance? / 採択率と分散比の上限を指定すると、どの可測採択集合が平均二乗不均衡を最小にするか。 |
+
+The experimenter specifies how much variance may remain in any direction. The theorem determines the weights and shows that even an asymmetric acceptance region cannot improve the Gaussian optimum. The cap applies to the distribution of accepted assignments, so individual assignments can still have large imbalances.
+
+実験者が「どの方向でも分散を元の何割までに抑えたいか」を決めると、定理から重みが決まります。ガウスモデルでは非対称な採択領域まで許しても最適値は改善しません。上限は採択された割付全体での分散に課すため、個々の割付では大きな偏りが残ることがあります。
 
 ## Six-dimensional example / 6次元の例
 
@@ -37,6 +54,10 @@ The eigenvalues are 0.1, 0.5 and 2.4, each repeated twice. The shaded region mee
 | Weighted sum / 加重和 | 0.424530 | 4.32% |
 | Ridge / リッジ型 | 0.483775 | 18.88% |
 | Mahalanobis / マハラノビス球 | 0.639289 | 57.09% |
+
+The Mahalanobis rule retains 10.65% of the original variance in every direction. With an 18% cap, the optimal rule can retain 18% in the lowest-variance eigenspace and just 4.09% in the highest. Reducing variance where the original spread is largest brings the loss down from 0.6393 to 0.4070.
+
+マハラノビス球では全方向で元の分散の 10.65% が残ります。上限を 18% とすると、最適則では最小固有値の方向で 18% を残す一方、最大固有値の方向では 4.09% まで抑えます。もとのばらつきが大きい方向を重点的に抑えることで、損失は 0.6393 から 0.4070 に下がります。
 
 These are fixed feasible candidates for one spectrum. The 4.19% difference concerns Gaussian imbalance loss. In the finite-population experiments, the direction of the estimation error comparison varied with the outcome model.
 
