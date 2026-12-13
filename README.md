@@ -10,9 +10,17 @@ In a randomized experiment, we can draw assignments repeatedly and keep only tho
 
 Imagine a job training trial with two baseline measurements, earnings in each of the previous two years. If the two are highly correlated, groups can differ substantially in average earnings but usually differ little in earnings growth. A rule that minimizes total squared imbalance can therefore do little to reduce the variance of the growth contrast relative to complete randomization. Yet growth might be the better predictor of earnings after training.
 
-Under a centered Gaussian model, we minimize the expected squared distance between the group means at a fixed acceptance probability. We cap each contrast's variance after acceptance relative to its variance before acceptance. Whenever feasible, the optimal acceptance region is an ellipsoid, unique up to Gaussian null sets.
+### Main theorem (Theorem 1, §2)
 
-To construct it, whiten the mean difference in the eigenbasis of its covariance. For an eigenvalue λ, weight the squared coordinates by **max(λ, c)**. Choose the floor c to meet the variance cap, then accept scores below the prescribed probability quantile, including the boundary. As the cap tightens, the rule moves from a Euclidean ball to a Mahalanobis ball. A tighter cap than the latter achieves is infeasible.
+**Among all measurable acceptance regions, a single ellipsoid minimizes expected squared imbalance whenever the constraints are feasible.** The result assumes a centered Gaussian mean difference with positive definite covariance, a fixed acceptance probability and a common cap on the variance ratio of every linear contrast. The optimizer is unique up to Gaussian null sets.
+
+Whiten the mean difference in the covariance eigenbasis. Weight each squared coordinate by **max(λ, c)**, where λ is its eigenvalue, and accept scores at or below the target quantile. A loose cap gives the Euclidean ball. Tightening the cap raises the weight floor c until the rule becomes the Mahalanobis ball. Its variance ratio is the smallest feasible cap.
+
+### Main results
+
+- **When can existing rules attain the optimum?** For a cap strictly between the two balls’ maximum variance ratios, ridge and weighted-sum rules can each attain the optimum with two distinct eigenvalues. With three or more, neither can. The two-threshold rule cannot attain an interior optimum (Proposition 2, §4).
+- **How large is the gap?** At 1% acceptance and a cap of 0.18 in the six-dimensional example, the best feasible losses exceed the optimum by **4.19% for two thresholds, 4.32% for the weighted sum and 18.88% for ridge**. Table 5.2 bounds the minima over the full parameter ranges.
+- **What carries over to treatment effects?** In the finite-population study, the ranking by estimation error changed with the predictive direction (§6). The Gaussian result gives no uniform ranking for treatment effect estimation.
 
 ## どの割付を採択するか
 
@@ -20,9 +28,17 @@ To construct it, whiten the mean difference in the eigenbasis of its covariance.
 
 職業訓練の効果を調べる実験で、参加者の前年と前々年の所得を使って割付を決めるとします。両年の所得の相関が高いと、無作為に分けた二群の間で、所得水準には差が生じやすく、所得の前年差には差が生じにくくなります。群間差の二乗和を小さくするだけでは、もともとばらつきの小さい前年差について、群間差の分散がほとんど減らないことがあります。ところが、訓練後の所得をよく予測するのは、この前年差かもしれません。
 
-本研究は、群間の平均差が中心ガウス分布に従うモデルで、採択前に対する採択後の分散比に全方向共通の上限を設け、群間の平均二乗距離を最小化します。実行可能なら、最適な採択領域は零集合の差を除いて一意の楕円体です。
+### 主定理（第2節・定理1）
 
-共分散の固有基底で平均差を白色化し、各座標の二乗に **max(λ, c)** の重みを付けます。λ は対応する固有値です。分散上限に合わせて下限 c を調整し、重み付き二乗和が指定した採択率の分位点以下なら採択します。制約を厳しくすると、ユークリッド球からマハラノビス球に移ります。マハラノビス球の分散比を下回る上限は達成できません。
+**制約を満たす採択領域が存在すれば、すべての可測採択領域の中で、群間の平均二乗距離を最小にするのは一意の楕円体です。** 群間平均差は正定値の共分散を持つ中心ガウス分布に従うと仮定し、採択率を固定して、あらゆる線形結合の採択前後の分散比に共通の上限を課します。一意性は確率ゼロの集合の違いを除いて成り立ちます。
+
+共分散の固有基底で平均差を白色化し、各座標の二乗に **max(λ, c)** の重みを付けます。λ は対応する固有値です。重み付き二乗和が指定した採択率の分位点以下なら採択します。制約が緩いときはユークリッド球が最適です。上限を厳しくすると重みの下限 c が上がり、最後にマハラノビス球になります。その分散比が達成可能な最小の上限です。
+
+### 主結果
+
+- **既存の採択則でも最適になるか。** 上限が両球の最大分散比の間にある場合、相異なる固有値が2個ならリッジ型と加重和はそれぞれ最適則を再現できます。3個以上ではどちらも再現できません。二閾値則はこの範囲では常に最適則と異なります（第4節・命題2）。
+- **損失にどれだけ差が出るか。** 採択率1%、上限0.18の6次元例で、制約を満たす範囲で各方式の係数を最適化しても、最小損失は最適楕円体より **二閾値で4.19%、加重和で4.32%、リッジ型で18.88%** 大きくなりました。表5.2でパラメータ全域にわたる最小値を区間で保証しています。
+- **処置効果の推定にも有利か。** 有限集団の実験では、転帰を予測する方向によって推定誤差の順位が変わりました。ガウスモデルでの最適性から、処置効果の推定精度に一律の優劣はつきません（第6節）。
 
 ## How this relates to earlier work / 先行研究との関係
 
